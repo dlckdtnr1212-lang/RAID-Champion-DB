@@ -2,12 +2,12 @@
   "payload": {
     "format_version": 1,
     "channel": "beta",
-    "sequence": 12,
-    "expires_at": 1810385626,
+    "sequence": 13,
+    "expires_at": 1812846662,
     "local_proof_only": false,
     "data_manifest_canonical_sha256": "0005f4a7e77325d31c372c0974eb492b5fc9db75a75c867e885814df3f8c02a5",
     "program": {
-      "package_version": "1.0.0-beta.30.7",
+      "package_version": "1.0.0-beta.30.8",
       "app_version": "1.0.0-beta.30",
       "data_schema_version": 1,
       "supported_data_versions": {
@@ -19,30 +19,30 @@
         "Assets": [
           {
             "PackageId": "JYrun.RAIDChampionDB",
-            "Version": "1.0.0-beta.30.7",
+            "Version": "1.0.0-beta.30.8",
             "Type": "Full",
-            "FileName": "JYrun.RAIDChampionDB-1.0.0-beta.30.7-beta-full.nupkg",
-            "SHA1": "5BA5D9D6FDA37B74D1F9C5D78CC985562CB5895B",
-            "SHA256": "816ABDE06C13876E6837836BC19C7A59DEB04C048185C4815CB0D1B37A192CC1",
-            "Size": 1001640618
+            "FileName": "JYrun.RAIDChampionDB-1.0.0-beta.30.8-beta-full.nupkg",
+            "SHA1": "DA8D7A697FC006906DFB04DF5A4B8757BFB71B3F",
+            "SHA256": "2D18EED0CEADCDD5ECF5B59877E41EEC74F784749075EC74138F799ABD087300",
+            "Size": 1017662017
           },
           {
             "PackageId": "JYrun.RAIDChampionDB",
-            "Version": "1.0.0-beta.30.7",
+            "Version": "1.0.0-beta.30.8",
             "Type": "Delta",
-            "FileName": "JYrun.RAIDChampionDB-1.0.0-beta.30.7-beta-delta.nupkg",
-            "SHA1": "2D125B5064E5306F04AEC1B30C6A0546362CCC7E",
-            "SHA256": "68DF1FB2E029C3F6FBD6DD154B20410FC8AD95146A13EDD9C2C79DEC0C4BF365",
-            "Size": 4044180
+            "FileName": "JYrun.RAIDChampionDB-1.0.0-beta.30.8-beta-delta.nupkg",
+            "SHA1": "4D924C0DA9D29B2E77E5AB2F6471A52D4424070C",
+            "SHA256": "BFA1C1AD9DEF43D090FB71AC3DFE4F604376EEC90C4CC7CD8DDB6668FDE04F23",
+            "Size": 21333539
           }
         ]
       },
       "urls": {
-        "JYrun.RAIDChampionDB-1.0.0-beta.30.7-beta-full.nupkg": "https://github.com/dlckdtnr1212-lang/RAID-Champion-DB/releases/download/v1.0.0-beta.30.7/JYrun.RAIDChampionDB-1.0.0-beta.30.7-beta-full.nupkg",
-        "JYrun.RAIDChampionDB-1.0.0-beta.30.7-beta-delta.nupkg": "https://github.com/dlckdtnr1212-lang/RAID-Champion-DB/releases/download/v1.0.0-beta.30.7/JYrun.RAIDChampionDB-1.0.0-beta.30.7-beta-delta.nupkg"
+        "JYrun.RAIDChampionDB-1.0.0-beta.30.8-beta-full.nupkg": "https://github.com/dlckdtnr1212-lang/RAID-Champion-DB/releases/download/v1.0.0-beta.30.8/JYrun.RAIDChampionDB-1.0.0-beta.30.8-beta-full.nupkg",
+        "JYrun.RAIDChampionDB-1.0.0-beta.30.8-beta-delta.nupkg": "https://github.com/dlckdtnr1212-lang/RAID-Champion-DB/releases/download/v1.0.0-beta.30.8/JYrun.RAIDChampionDB-1.0.0-beta.30.8-beta-delta.nupkg"
       }
     }
   },
-  "signature": "z3e0KtFXhGVMbrDbW5o5/J+XF5ZYns4mzdbaMsk1dyJ4NGleRq21T66b2Qvcq55eEZD7PNefIiZXasOVdNSEBw==",
+  "signature": "epWNIO42e2FFcfvFmlbXdtrKJiGV9xsEaDJZ5BRzOMdYkGPLFf/8W/mI5MfRqmmJoGVRpAjK3upuDxK2QNpyAw==",
   "key_id": "raid_release_1"
 }

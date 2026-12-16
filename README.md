@@ -4,13 +4,13 @@ RAID Champion DB는 한국 RAID: Shadow Legends 유저를 위한 무료 Windows 
 
 ## 최신 베타버전 다운로드
 
-**프로그램 1.0.0-beta.30.7 · Windows 10/11 64비트 · 무료**
+**프로그램 1.0.0-beta.30.8 · Windows 10/11 64비트 · 무료**
 
-[공식 beta.30.7 Release](https://github.com/dlckdtnr1212-lang/RAID-Champion-DB/releases/tag/v1.0.0-beta.30.7)
+[공식 beta.30.8 Release](https://github.com/dlckdtnr1212-lang/RAID-Champion-DB/releases/tag/v1.0.0-beta.30.8)
 
 ### 처음 설치하는 분
 
-[JYrun.RAIDChampionDB-beta-Setup.exe](https://github.com/dlckdtnr1212-lang/RAID-Champion-DB/releases/download/v1.0.0-beta.30.7/JYrun.RAIDChampionDB-beta-Setup.exe) **하나만** 다운로드해 설치하세요. Windows 10/11 64비트를 지원하며 Python을 별도로 설치할 필요가 없습니다. Setup은 약 1.01GB입니다.
+[JYrun.RAIDChampionDB-beta-Setup.exe](https://github.com/dlckdtnr1212-lang/RAID-Champion-DB/releases/download/v1.0.0-beta.30.8/JYrun.RAIDChampionDB-beta-Setup.exe) **하나만** 다운로드해 설치하세요. Windows 10/11 64비트를 지원하며 Python을 별도로 설치할 필요가 없습니다. Setup은 약 1.03GB입니다.
 
 ### beta.29 ZIP을 사용하던 분
 
@@ -30,7 +30,7 @@ RAID Champion DB는 한국 RAID: Shadow Legends 유저를 위한 무료 Windows 
 
 작업을 저장하고 앱의 적용·종료·재실행 안내를 따라 주세요. 프로그램 파일은 앱이 안전하게 닫힌 뒤 교체되며, 게임 데이터는 재시작 후 화면에 반영됩니다. 설정이나 작업 상태에 따라 사용자 확인이 필요할 수 있습니다. 자동 설치를 껐다면 업데이트 화면에서 수동 확인·적용이 필요할 수 있습니다.
 
-프로그램은 **1.0.0-beta.30.7**, 최초 오프라인 실행 데이터는 **1.0.0**입니다. 최초 온라인 업데이트 후 재시작하면 데이터 **1.0.1**을 사용합니다. 이미 호환 데이터 1.0.1이 설치된 PC는 이를 계속 사용합니다. 오프라인에서는 이미 설치된 데이터를 사용합니다. 기본 위치의 개인 보유 챔피언·팀 자료는 업데이트와 구분해 보호합니다.
+프로그램은 **1.0.0-beta.30.8**, 최초 오프라인 실행 데이터는 **1.0.0**입니다. 최초 온라인 업데이트 후 재시작하면 데이터 **1.0.1**을 사용합니다. 이미 호환 데이터 1.0.1이 설치된 PC는 이를 계속 사용합니다. 오프라인에서는 이미 설치된 데이터를 사용합니다. 기본 위치의 개인 보유 챔피언·팀 자료는 업데이트와 구분해 보호합니다.
 
 ## 다운로드 파일 구분
 
@@ -44,6 +44,13 @@ RAID Champion DB는 한국 RAID: Shadow Legends 유저를 위한 무료 Windows 
 | `.txt` | Windows 메모장으로 읽을 수 있는 안내·라이선스·해시 목록 |
 
 이 파일들은 업데이트와 배포 관리에 필요하므로 Release에서 삭제하지 않습니다. Delta를 사용할 수 없는 경우 앱이 더 큰 Full 파일을 받을 수 있습니다.
+
+## beta.30.8 주요 변경
+
+- 데몬로드·히드라·키메라 저장팀 전투 분석과 실전 기록 비교를 개선했습니다.
+- 히드라 로테이션·난이도와 키메라 65턴 종료 규칙을 반영했습니다.
+- 데몬로드 행동 순서 분석과 내장 한국어 사용설명서를 제공합니다.
+- 설치형 베타에서 업데이트와 사용자 데이터 보존을 확인했습니다.
 
 ## beta.30.7 주요 변경
 
@@ -60,14 +67,14 @@ RAID Champion DB는 한국 RAID: Shadow Legends 유저를 위한 무료 Windows 
 
 ![Windows SmartScreen 설치 안내](docs/images/windows_smartscreen_guide.png)
 
-1. [공식 GitHub Release](https://github.com/dlckdtnr1212-lang/RAID-Champion-DB/releases/tag/v1.0.0-beta.30.7)에서 받은 설치 파일인지 확인합니다.
+1. [공식 GitHub Release](https://github.com/dlckdtnr1212-lang/RAID-Champion-DB/releases/tag/v1.0.0-beta.30.8)에서 받은 설치 파일인지 확인합니다.
 2. 화면의 **'추가 정보'**를 클릭합니다.
 3. 표시된 앱 이름이 `JYrun.RAIDChampionDB-beta-Setup.exe`인지 확인합니다.
 4. 출처와 파일을 신뢰하는 경우 **'실행'**을 선택해 설치를 계속할 수 있습니다. 이름만으로 안전성을 판단하지 마세요.
 
 위 이미지는 강조 표시가 추가된 **설치 안내 예시**로, 실제 Windows 화면과 일부 다를 수 있습니다.
 
-제작자는 **2026년 11월 15일 자신의 PC에서 이전 beta.30.6 설치 파일을 알약으로 검사해 탐지 항목이 없었다**고 확인했습니다. 이는 이전 설치 파일에 대한 개인 검사 결과이며, 현재 beta.30.7이나 모든 PC 환경의 안전성을 인증하는 것은 아닙니다. 파일 출처가 불분명하거나 백신이 실제 위협을 탐지하면 실행하지 마세요. Windows Defender·알약 등 보안 기능을 끌 필요는 없습니다.
+제작자는 **2026년 11월 15일 자신의 PC에서 이전 beta.30.6 설치 파일을 알약으로 검사해 탐지 항목이 없었다**고 확인했습니다. 이는 이전 설치 파일에 대한 개인 검사 결과이며, 현재 beta.30.8이나 모든 PC 환경의 안전성을 인증하는 것은 아닙니다. 파일 출처가 불분명하거나 백신이 실제 위협을 탐지하면 실행하지 마세요. Windows Defender·알약 등 보안 기능을 끌 필요는 없습니다.
 
 프로그램 실행에는 **WebView2 Runtime과 .NET Framework 4.6.2 이상**이 필요하며, Setup에 포함되지 않습니다. 자세한 내용은 [설치·백업 안내](https://github.com/dlckdtnr1212-lang/RAID-Champion-DB/releases/download/v1.0.0-beta.30.7/INSTALL_KO.md)를 참고하세요. 설치 문제가 있다면 [GitHub Issues](https://github.com/dlckdtnr1212-lang/RAID-Champion-DB/issues)에 Windows 버전과 오류 화면을 알려주세요.
 
@@ -112,7 +119,7 @@ RAID Champion DB는 한국 RAID: Shadow Legends 유저를 위한 무료 Windows 
 
 ## 베타버전 안내
 
-현재 공식 배포는 beta.30.7입니다. 최초 공개 beta.29 이후에도 사용자 전투 기록과 피드백을 받아 개선하고 있습니다.
+현재 공식 배포는 beta.30.8입니다. 최초 공개 beta.29 이후에도 사용자 전투 기록과 피드백을 받아 개선하고 있습니다.
 
 챔피언 검색과 데이터베이스 기능을 제공하며, 데몬로드 전투 분석 기능의 정확도를 실제 게임 기록과 비교하여 개선하는 단계입니다.
 
