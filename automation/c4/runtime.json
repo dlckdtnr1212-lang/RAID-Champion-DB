@@ -212,11 +212,15 @@
     "tools/program_update_release.py": {
       "sha256": "9f644c9cdcee7e8852b265aa1722379ec052cec28968dc1f62879eef15dd3ebc",
       "size": 11596
+    },
+    "ui_web_proof/combat_gear_mastery_catalog.py": {
+      "sha256": "02e1d04853d1ae59a61e165ea7117373d0f50b26a27b3288465f60c9366a8b57",
+      "size": 3691
     }
   },
   "format_version": 1,
   "note": "Reviewed fixed runtime; automation never edits program code/EXE. Game data baseline only.",
   "private_data_included": false,
-  "sha256": "362d3b274f3842fc5f717dc4e44abcbe802099260cdd14822079d962e7fde8e4",
-  "size": 2959561
+  "sha256": "f58ac19cb43e6f9b00048ce48b790993100c878456a0696ab173e6f678ad72d8",
+  "size": 2960887
 }
